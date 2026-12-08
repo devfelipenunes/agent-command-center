@@ -1,0 +1,44 @@
+Python 3.13.5
+test_accent (test_core.RouterTests.test_accent) ... ok
+test_alias (test_core.RouterTests.test_alias) ... ok
+test_ambiguous (test_core.RouterTests.test_ambiguous) ... ok
+test_back (test_core.RouterTests.test_back) ... ok
+test_bad_number (test_core.RouterTests.test_bad_number) ... ok
+test_direct (test_core.RouterTests.test_direct) ... ok
+test_discovery (test_core.RouterTests.test_discovery) ... ok
+test_discovery_duplicate (test_core.RouterTests.test_discovery_duplicate) ... ok
+test_discovery_incomplete (test_core.RouterTests.test_discovery_incomplete) ... ok
+test_discovery_multiple_pages (test_core.RouterTests.test_discovery_multiple_pages) ... ok
+test_discovery_unknown_effect (test_core.RouterTests.test_discovery_unknown_effect) ... ok
+test_exact_entity_precedes_action (test_core.RouterTests.test_exact_entity_precedes_action) ... ok
+test_multiword (test_core.RouterTests.test_multiword) ... ok
+test_no_menu (test_core.RouterTests.test_no_menu) ... ok
+test_numeric_bound (test_core.RouterTests.test_numeric_bound) ... ok
+test_prefix (test_core.RouterTests.test_prefix) ... ok
+test_priority (test_core.RouterTests.test_priority) ... ok
+test_repeat (test_core.RouterTests.test_repeat) ... ok
+test_select (test_core.RouterTests.test_select) ... ok
+test_session_isolation (test_core.RouterTests.test_session_isolation) ... ok
+test_stale_action (test_core.RouterTests.test_stale_action) ... ok
+test_stale_entity (test_core.RouterTests.test_stale_entity) ... ok
+test_unknown (test_core.RouterTests.test_unknown) ... ok
+test_unknown_effect (test_core.RouterTests.test_unknown_effect) ... ok
+test_workspace (test_core.RouterTests.test_workspace) ... ok
+test_write_review (test_core.RouterTests.test_write_review) ... ok
+test_cursor_loop (test_live.LiveTests.test_cursor_loop) ... ok
+test_forged_entity (test_live.LiveTests.test_forged_entity) ... ok
+test_forged_write (test_live.LiveTests.test_forged_write) ... ok
+test_github_menu (test_live.LiveTests.test_github_menu) ... ok
+test_github_read (test_live.LiveTests.test_github_read) ... ok
+test_no_mutating_calls (test_live.LiveTests.test_no_mutating_calls) ... ok
+test_notion_invalid_id (test_live.LiveTests.test_notion_invalid_id) ... ok
+test_notion_menu (test_live.LiveTests.test_notion_menu) ... ok
+test_notion_read (test_live.LiveTests.test_notion_read) ... ok
+test_pagination (test_live.LiveTests.test_pagination) ... ok
+test_path_injection (test_live.LiveTests.test_path_injection) ... ok
+test_pr_read (test_live.LiveTests.test_pr_read) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.003s
+
+OK
